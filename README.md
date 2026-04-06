@@ -7,7 +7,7 @@ ________________________________________
 The system utilizes a primary coordinator and specialized sub-agents to handle complex workflows:
 •	👑 Plant AI (Root Agent): The main entry point for the application. It greets the user, saves their prompt to the system state, and delegates control to the workflow .
 •	🔍 Research Agent: A domain expert that uses the Wikipedia tool to gather information on plant care, sunlight requirements, and soil conditions .
-•	🛠️ Task Agent: A system manager that interacts with structured data to store and retrieve gardening chores .
+•	🛠️ Task Agent: A system manager that interacts with structured data to store and retrieve gardening chores . Also, it marks a task as completed and remove it from the pending list 
 ________________________________________
 ✨ Core Features
 •	🗄️ Structured Data Storage: Maintains a persistent record of garden tasks and plant locations.
@@ -50,5 +50,10 @@ ________________________________________
 <img width="1866" height="736" alt="image" src="https://github.com/user-attachments/assets/40fa1deb-71e9-4d32-af35-f4e63b266ab9" />
 
 <img width="1869" height="760" alt="image" src="https://github.com/user-attachments/assets/6a404853-b07d-455f-b134-dee668307ffd" />
+
+<img width="1921" height="783" alt="Screenshot 2026-04-06 220518" src="https://github.com/user-attachments/assets/ab61bbfe-86aa-4d2a-b8b2-da13d4596c67" />
+
+<img width="1923" height="752" alt="image" src="https://github.com/user-attachments/assets/87e9631a-e106-4eb7-a3a3-4708ceb00127" />
+
 ________________________________________
 
